@@ -20,25 +20,25 @@
               </a>
             </li>
             <li class="nav-item mb-3">
-              <a href="<?= BASE_URL ?>index.php?url=productcontroller/index" class="text-decoration-none text-white">
+              <a href="<?= BASE_URL ?>productcontroller" class="text-decoration-none text-white">
                 <i class="bi bi-box-seam-fill me-2"></i>
                 Products
               </a>
             </li>
             <li class="nav-item mb-3">
-              <a href="<?= BASE_URL ?>index.php?url=customercontroller/index" class="text-decoration-none text-white">
+              <a href="<?= BASE_URL ?>customercontroller" class="text-decoration-none text-white">
                 <i class="bi bi-people-fill me-2"></i>
                 Customers
               </a>
             </li>
             <li class="nav-item mb-3">
-              <a href="<?= BASE_URL ?>index.php?url=staffcontroller/index" class="text-decoration-none text-white">
+              <a href="<?= BASE_URL ?>staffcontroller" class="text-decoration-none text-white">
                 <i class="bi bi-people-fill me-2"></i>
                 Staffs
               </a>
             </li>
             <li class="nav-item mb-3">
-              <a href="<?= BASE_URL ?>index.php?url=ordercontroller/index" class="text-decoration-none text-white">
+              <a href="<?= BASE_URL ?>ordercontroller" class="text-decoration-none text-white">
                 <i class="bi bi-cart-fill me-2"></i>
                 Orders
               </a>
