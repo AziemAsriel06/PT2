@@ -8,37 +8,37 @@
           <hr>                  
           <ul class="mynav nav nav-pills flex-column">
             <li class="nav-item mb-3 mt-2">
-              <a href="home.php" class="text-decoration-none text-white">
+              <a href="<?= BASE_URL ?>" class="text-decoration-none text-white">
                 <i class="bi bi-house-fill me-2"></i>
                 Home
               </a>
             </li>
             <li class="nav-item mb-3">
-              <a href="home.php#brands" class="text-decoration-none text-white">
+              <a href="<?= BASE_URL ?>#brands" class="text-decoration-none text-white">
                 <i class="bi bi-bar-chart-line-fill me-2"></i>
                 Dashboard
               </a>
             </li>
             <li class="nav-item mb-3">
-              <a href="products.php" class="text-decoration-none text-white">
+              <a href="<?= BASE_URL ?>index.php?url=productcontroller/index" class="text-decoration-none text-white">
                 <i class="bi bi-box-seam-fill me-2"></i>
                 Products
               </a>
             </li>
             <li class="nav-item mb-3">
-              <a href="customers.php" class="text-decoration-none text-white">
+              <a href="<?= BASE_URL ?>index.php?url=customercontroller/index" class="text-decoration-none text-white">
                 <i class="bi bi-people-fill me-2"></i>
                 Customers
               </a>
             </li>
             <li class="nav-item mb-3">
-              <a href="staffs.php" class="text-decoration-none text-white">
+              <a href="<?= BASE_URL ?>index.php?url=staffcontroller/index" class="text-decoration-none text-white">
                 <i class="bi bi-people-fill me-2"></i>
                 Staffs
               </a>
             </li>
             <li class="nav-item mb-3">
-              <a href="orders.php" class="text-decoration-none text-white">
+              <a href="<?= BASE_URL ?>index.php?url=ordercontroller/index" class="text-decoration-none text-white">
                 <i class="bi bi-cart-fill me-2"></i>
                 Orders
               </a>

@@ -6,6 +6,8 @@ class OrderDetailController extends Controller {
     private $productModel;
  
     public function __construct() {
+        if (session_status() === PHP_SESSION_NONE) session_start();
+
         $this->detailModel  = $this->model("orderdetailmodel");
         $this->orderModel   = $this->model("ordermodel");
         $this->productModel = $this->model("productmodel");

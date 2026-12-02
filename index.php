@@ -20,11 +20,8 @@ if (!empty($url[0])) {
   $controllerFile = "controller/$controllerName.php";
 }
 else {
-    
-    $controllerName = "productcontroller";
-    $method = "index";
-    $params = array();
-    $controllerFile = "controller/$controllerName.php";
+     require_once 'views/home.php';
+    exit;
 }
 
 if (file_exists($controllerFile)) {

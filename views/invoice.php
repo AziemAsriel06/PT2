@@ -1,4 +1,4 @@
-php
+
 <?php
 $order      = $order ?? [];
 $details    = $details ?? [];
@@ -65,9 +65,9 @@ ob_start();
                             <tr>
                                 <td><?= $no++ ?></td>
                                 <td><?= htmlspecialchars($detail['fld_product_name'] ?? $detail['fld_product_num']) ?></td>
-                                <td>$<?= number_format((float) ($detail['fld_product_price'] ?? 0), 2) ?></td>
+                                <td>RM<?= number_format((float) ($detail['fld_product_price'] ?? 0), 2) ?></td>
                                 <td><?= htmlspecialchars($detail['fld_order_detail_quantity']) ?></td>
-                                <td class="text-end">$<?= number_format($detail['line_total'], 2) ?></td>
+                                <td class="text-end">RM<?= number_format($detail['line_total'], 2) ?></td>
                             </tr>
                         <?php endforeach; ?>
                     <?php else: ?>
@@ -77,7 +77,7 @@ ob_start();
                 <tfoot>
                     <tr>
                         <th colspan="4" class="text-end">Grand Total</th>
-                        <th class="text-end">$<?= number_format($grandTotal, 2) ?></th>
+                        <th class="text-end">RM<?= number_format($grandTotal, 2) ?></th>
                     </tr>
                 </tfoot>
             </table>

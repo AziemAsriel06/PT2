@@ -106,6 +106,7 @@ class ProductModel {
         $result = $stmt->execute();
         return $result;
     }
+    
 }
  
 ?>
